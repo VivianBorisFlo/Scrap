@@ -23,6 +23,8 @@ if response.status_code == 200:
 
     # print("soup", soup)  
     print(div_with_class.text)
+
+    print("\n🔍 Searching for all links on the page...")
     
     print("\n✅ Data saved to 'scraped_links.csv'")
 else:
